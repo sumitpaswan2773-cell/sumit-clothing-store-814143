@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sumit Clothing Store - fashion for everyone in Jasidih, Deoghar, Jharkhand. Order on WhatsApp.">
+<title>Sumit Clothing Store | Fashion for Everyone</title>
+<style>
+:root{--ink:#202033;--pink:#ff4f91;--orange:#ff9d3d;--purple:#7255e8;--mint:#d9fff0;--cream:#fffaf4}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
+a{color:inherit}.top{background:#211b3b;color:white;text-align:center;padding:9px 14px;font-size:13px}
+header{position:sticky;top:0;z-index:5;background:#fff;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 3px 18px #271a3210}
+.logo{font-weight:900;font-size:21px;line-height:1.05}.logo span{color:var(--pink)}nav{display:flex;gap:20px;font-size:14px}nav a{text-decoration:none;font-weight:700}
+.btn{display:inline-block;border:0;border-radius:30px;padding:13px 19px;background:#211b3b;color:white;text-decoration:none;font-weight:800;cursor:pointer}
+.hero{margin:22px auto 30px;width:90%;max-width:1200px;min-height:350px;border-radius:28px;padding:48px 6%;display:flex;align-items:center;overflow:hidden;background:linear-gradient(115deg,#ffe0ef,#fff0d7 52%,#e4dcff);position:relative}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#ffffff70;right:8%;top:28px}
+.hero-copy{position:relative;z-index:1;max-width:550px}.eyebrow{color:#a53c80;font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:.98;margin:14px 0}.hero p{font-size:17px;line-height:1.6;max-width:460px}
+.hero-art{position:absolute;right:10%;z-index:1;font-size:clamp(100px,18vw,190px);filter:drop-shadow(0 15px 10px #6c3b3b20)}
+section{width:90%;max-width:1200px;margin:45px auto}.section-head{text-align:center;margin-bottom:24px}.section-head h2{font-size:30px;margin:7px}.section-head p{color:#6b6877}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{border-radius:20px;padding:23px 12px;text-align:center;font-weight:900;background:white;box-shadow:0 8px 25px #291b300b}.category b{display:block;font-size:42px;margin-bottom:10px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:white;border-radius:20px;overflow:hidden;box-shadow:0 8px 25px #291b300b}.pic{height:175px;display:grid;place-items:center;font-size:76px;background:linear-gradient(135deg,#ffe0ed,#e6e1ff)}.product:nth-child(2) .pic{background:linear-gradient(135deg,#d8fff0,#dcecff)}.product:nth-child(3) .pic{background:linear-gradient(135deg,#fff0cf,#ffdfdf)}.product:nth-child(4) .pic{background:linear-gradient(135deg,#e4e0ff,#fce1f3)}
+.info{padding:15px}.info h3{margin:0 0 7px;font-size:16px}.price{font-weight:900;color:#d83d82;margin:8px 0}.muted{font-size:12px;color:#777}.order{width:100%;text-align:center;margin-top:9px;background:#1fbd72}
+.banner{background:linear-gradient(100deg,#6e50dc,#ef4f9b);color:white;padding:28px;border-radius:22px;text-align:center}.banner h2{margin:0 0 8px}.banner p{margin:0 0 16px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}.about-card{background:white;padding:25px;border-radius:22px;line-height:1.7}.map{background:#eee7ff;border-radius:22px;padding:25px;line-height:1.8}
+footer{background:#211b3b;color:white;padding:35px 5%;text-align:center;line-height:1.8}footer a{color:#ffd2e5}
+.float{position:fixed;bottom:18px;right:18px;background:#20bd69;color:white;text-decoration:none;border-radius:50px;padding:15px 18px;font-weight:900;box-shadow:0 6px 20px #0003;z-index:6}
+@media(max-width:750px){nav{display:none}.hero{padding:34px 7%;min-height:390px;align-items:flex-start}.hero-art{right:7%;bottom:14px;font-size:105px}.hero-copy{max-width:100%}.hero p{max-width:330px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:12px}.pic{height:135px;font-size:60px}.about{grid-template-columns:1fr}}
+@media(max-width:380px){.products{grid-template-columns:1fr}.product{display:grid;grid-template-columns:110px 1fr}.pic{height:100%;min-height:145px}.info{padding:12px}}
+</style>
+</head>
+<body>
+<div class="top">✨ New styles • Great choices • Easy WhatsApp ordering ✨</div>
+<header>
+  <div class="logo">SUMIT <span>CLOTHING</span><br><small style="font-size:11px;letter-spacing:2px">STORE</small></div>
+  <nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Collection</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://wa.me/919229241608?text=Hi%20Sumit%20Clothing%20Store!%20I%20want%20to%20know%20about%20your%20collection." target="_blank" rel="noopener">WhatsApp Us</a>
+</header>
+<main id="home">
+  <div class="hero">
+    <div class="hero-copy"><div class="eyebrow">Style • Comfort • Confidence</div><h1>Fashion for<br>Everyone.</h1><p>Discover colourful styles for boys, girls and kids, plus everyday fashion accessories. Your style, your choice!</p><a class="btn" href="#products">Explore Collection</a></div>
+    <div class="hero-art" aria-hidden="true">👕🛍️</div>
+  </div>
+  <section id="categories"><div class="section-head"><div class="eyebrow">Find your style</div><h2>Shop by Category</h2><p>Something special for everyone.</p></div>
+    <div class="categories">
+      <div class="category"><b>👔</b>Boys Fashion</div><div class="category"><b>👗</b>Girls Fashion</div><div class="category"><b>🧒</b>Kids Wear</div><div class="category"><b>🎒</b>Bags & Accessories</div>
+    </div>
+  </section>
+  <section id="products"><div class="section-head"><div class="eyebrow">Popular picks</div><h2>Featured Collection</h2><p>Sample items — message us for available sizes, colours and current prices.</p></div>
+    <div class="products">
+      <article class="product"><div class="pic">👕</div><div class="info"><h3>Casual T-Shirt</h3><div class="muted">Boys • Multiple colours</div><div class="price">Ask for price</div><button class="btn order" onclick="order('Casual T-Shirt')">Order on WhatsApp</button></div></article>
+      <article class="product"><div class="pic">👗</div><div class="info"><h3>Girls Fashion Dress</h3><div class="muted">Girls • Multiple designs</div><div class="price">Ask for price</div><button class="btn order" onclick="order('Girls Fashion Dress')">Order on WhatsApp</button></div></article>
+      <article class="product"><div class="pic">🧥</div><div class="info"><h3>Trendy Jacket</h3><div class="muted">Boys & Girls • Seasonal</div><div class="price">Ask for price</div><button class="btn order" onclick="order('Trendy Jacket')">Order on WhatsApp</button></div></article>
+      <article class="product"><div class="pic">👟</div><div class="info"><h3>Shoes & Accessories</h3><div class="muted">Everyday collection</div><div class="price">Ask for price</div><button class="btn order" onclick="order('Shoes & Accessories')">Order on WhatsApp</button></div></article>
+    </div>
+  </section>
+  <section><div class="banner"><h2>Found a style you love?</h2><p>Tap below and send your enquiry directly to our WhatsApp.</p><a class="btn" style="background:white;color:#6e50dc" href="https://wa.me/919229241608?text=Hi%20Sumit%20Clothing%20Store!%20Please%20share%20your%20latest%20collection." target="_blank" rel="noopener">Chat with Us</a></div></section>
+  <section id="contact"><div class="section-head"><div class="eyebrow">Visit or message us</div><h2>Find Our Store</h2></div><div class="about">
+    <div class="about-card"><h3>📍 Sumit Clothing Store</h3><p>Jasidih, District Deoghar<br>Jharkhand – 814143<br>India</p><p><b>WhatsApp:</b> +91 92292 41608</p><a class="btn" href="https://wa.me/919229241608?text=Hi%20Sumit%20Clothing%20Store!%20I%20would%20like%20to%20visit%20your%20shop." target="_blank" rel="noopener">Message on WhatsApp</a></div>
+    <div class="map"><h3>🗺️ Store Location</h3><p>Find Jasidih, Deoghar on Google Maps.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jasidih%2C%20Deoghar%2C%20Jharkhand%20814143%2C%20India" target="_blank" rel="noopener">Open Google Maps</a><p class="muted">Exact shop pin can be added when you have the shop's precise map location.</p></div>
+  </div></section>
+</main>
+<footer><strong>SUMIT CLOTHING STORE</strong><br>Fashion for Everyone<br>Jasidih, Deoghar, Jharkhand 814143, India<br>WhatsApp: +91 92292 41608<br><small>© 2026 Sumit Clothing Store. All rights reserved.</small></footer>
+<a class="float" href="https://wa.me/919229241608?text=Hi%20Sumit%20Clothing%20Store!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>
+function order(product){
+ const msg = `Hi Sumit Clothing Store! I am interested in: ${product}. Please share available colours, sizes and price.`;
+ window.open('https://wa.me/919229241608?text='+encodeURIComponent(msg),'_blank','noopener');
+}
+</script>
+</body></html>
